@@ -1,0 +1,24 @@
+{
+  "source": "Synthetic, standard furniture, side doors, centred windows",
+  "objective": "Choose a shortest valid grid route among equally scored layouts",
+  "train_rooms": 364,
+  "train_pairs": 806,
+  "validation": {
+    "rooms": 78,
+    "model_hits": 78,
+    "first_layout_hits": 37,
+    "nearest_hits": 51,
+    "nearest_accuracy": 0.6538461538461539,
+    "model_accuracy": 1.0,
+    "baseline_accuracy": 0.47435897435897434
+  },
+  "test": {
+    "rooms": 78,
+    "model_hits": 78,
+    "first_layout_hits": 39,
+    "nearest_hits": 47,
+    "nearest_accuracy": 0.6025641025641025,
+    "model_accuracy": 1.0,
+    "baseline_accuracy": 0.5
+  }
+}

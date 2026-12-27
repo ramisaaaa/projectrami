@@ -1,0 +1,204 @@
+{
+  "encoder": "sentence-transformers/clip-ViT-B-32",
+  "revision": "327ab6726d33c0e22f920c83f2ff9e4bd38ca37f",
+  "normalized": true,
+  "counts": {
+    "train": {
+      "minimalist": 110,
+      "industrial": 128,
+      "scandinavian": 96,
+      "modern": 125,
+      "boho": 89
+    },
+    "val": {
+      "modern": 30,
+      "industrial": 33,
+      "boho": 20,
+      "minimalist": 27,
+      "scandinavian": 21
+    },
+    "test": {
+      "modern": 38,
+      "scandinavian": 31,
+      "boho": 27,
+      "industrial": 40,
+      "minimalist": 33
+    }
+  },
+  "duplicates_removed": 33,
+  "classes": [
+    "boho",
+    "industrial",
+    "minimalist",
+    "modern",
+    "scandinavian"
+  ],
+  "val": {
+    "metrics": {
+      "boho": {
+        "precision": 0.55,
+        "recall": 0.55,
+        "f1-score": 0.55,
+        "support": 20.0
+      },
+      "industrial": {
+        "precision": 0.8285714285714286,
+        "recall": 0.8787878787878788,
+        "f1-score": 0.8529411764705882,
+        "support": 33.0
+      },
+      "minimalist": {
+        "precision": 0.4,
+        "recall": 0.2222222222222222,
+        "f1-score": 0.2857142857142857,
+        "support": 27.0
+      },
+      "modern": {
+        "precision": 0.5151515151515151,
+        "recall": 0.5666666666666667,
+        "f1-score": 0.5396825396825397,
+        "support": 30.0
+      },
+      "scandinavian": {
+        "precision": 0.5357142857142857,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.6122448979591837,
+        "support": 21.0
+      },
+      "accuracy": 0.5954198473282443,
+      "macro avg": {
+        "precision": 0.5658874458874459,
+        "recall": 0.5863924963924964,
+        "f1-score": 0.5681165799653194,
+        "support": 131.0
+      },
+      "weighted avg": {
+        "precision": 0.5789878060870427,
+        "recall": 0.5954198473282443,
+        "f1-score": 0.5794577372933906,
+        "support": 131.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        11,
+        0,
+        3,
+        4,
+        2
+      ],
+      [
+        1,
+        29,
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        6,
+        10,
+        8
+      ],
+      [
+        3,
+        5,
+        4,
+        17,
+        1
+      ],
+      [
+        3,
+        0,
+        2,
+        1,
+        15
+      ]
+    ]
+  },
+  "test": {
+    "metrics": {
+      "boho": {
+        "precision": 0.7307692307692307,
+        "recall": 0.7037037037037037,
+        "f1-score": 0.7169811320754716,
+        "support": 27.0
+      },
+      "industrial": {
+        "precision": 0.8478260869565217,
+        "recall": 0.975,
+        "f1-score": 0.9069767441860465,
+        "support": 40.0
+      },
+      "minimalist": {
+        "precision": 0.4857142857142857,
+        "recall": 0.5151515151515151,
+        "f1-score": 0.5,
+        "support": 33.0
+      },
+      "modern": {
+        "precision": 0.6285714285714286,
+        "recall": 0.5789473684210527,
+        "f1-score": 0.6027397260273972,
+        "support": 38.0
+      },
+      "scandinavian": {
+        "precision": 0.6296296296296297,
+        "recall": 0.5483870967741935,
+        "f1-score": 0.5862068965517241,
+        "support": 31.0
+      },
+      "accuracy": 0.6745562130177515,
+      "macro avg": {
+        "precision": 0.6645021323282193,
+        "recall": 0.664237936810093,
+        "f1-score": 0.662580899768128,
+        "support": 169.0
+      },
+      "weighted avg": {
+        "precision": 0.6690924079398481,
+        "recall": 0.6745562130177515,
+        "f1-score": 0.6699058208025097,
+        "support": 169.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        19,
+        0,
+        5,
+        1,
+        2
+      ],
+      [
+        1,
+        39,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        17,
+        6,
+        6
+      ],
+      [
+        2,
+        3,
+        9,
+        22,
+        2
+      ],
+      [
+        2,
+        2,
+        4,
+        6,
+        17
+      ]
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+.studio header button.watch-demo {
+  background:#e1ebf0; color:#294455; border:0; border-radius:24px;
+  font:600 14px system-ui; cursor:pointer; padding:11px 17px; margin-left:auto;
+}
+.studio header button.watch-demo:hover {background:#f2dce0}
+.watch-demo span {font-size:11px;margin-right:5px}
+.tour-dialog {width:min(92vw,960px);max-height:94dvh;padding:0;border:0;border-radius:18px;background:#faf7f3;color:#294455;margin:auto}
+.tour-dialog::backdrop {background:rgb(18 32 44 / 74%)}
+.tour-dialog div {display:flex;align-items:center;justify-content:space-between;padding:8px 16px;font:600 15px system-ui}
+.studio .tour-dialog div button {background:transparent;color:inherit;padding:10px;border:0;cursor:pointer;font:inherit}
+.tour-dialog video {width:100%;display:block;aspect-ratio:16/9;max-height:calc(94dvh - 60px);background:#18242e}

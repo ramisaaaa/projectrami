@@ -1,0 +1,26 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.vercel/
+*.pem
+*.key
+kaggle.json
+.DS_Store
+
+# Training data and local outputs
+/Pinterest Interior Design Images and Metadata/
+/ml/data/
+/ml/local_previews/
+/ml/duplicates.json
+*.joblib
+*.npz
+.cache/
+.venv/
+__pycache__/
+*.pyc
+/bedroom-demo.zip
+
+# Keep dataset photographs out of the portfolio repository
+/frontend/public/bedrooms/*.jpg
+/frontend/public/bedrooms/scandinavian-redesign.png

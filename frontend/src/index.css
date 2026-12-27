@@ -1,0 +1,12 @@
+:root {
+  --chalk: #fffdf8;
+  --rose: #dfb0ac;
+  --blue: #91afc0;
+  color: #2c4756;
+  background: #faf8f4;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+}

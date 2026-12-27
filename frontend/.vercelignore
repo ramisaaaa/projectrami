@@ -1,0 +1,5 @@
+dist/
+dist-demo/
+node_modules/
+public/bedrooms/*.jpg
+public/bedrooms/scandinavian-redesign.png
