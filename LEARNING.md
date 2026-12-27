@@ -595,3 +595,7 @@ Added a root .gitignore to keep local datasets, model files, credentials and gen
 ## Step 72 — Prepare the first Git commit
 
 Initialized main and added a root README with the demo instructions. Tested a copy of the staged source using the installed dependencies. The portfolio build succeeded without the dataset or model caches. Git staging is local. A GitHub push needs account authorization.
+
+## Step 73 — Document the complete system
+
+Expanded README.md with the portfolio and full studio workflows, technology stack, computer vision pipeline, training methods, evaluation, local setup and API routes. Checked the relative links and compared the reported classification and ranking results with ml/metrics.json and ml/layout_metrics.json. The synthetic route experiment measures a different objective from image classification.
