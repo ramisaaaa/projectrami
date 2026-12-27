@@ -1,4 +1,4 @@
-# AI Interior Designer · Bedroom Studio
+# An AI Interior Designer · Bedroom Studio
 
 Turn a bedroom photo, room measurements and a written brief into design proposals you can explore in 3D. Adjust furniture placement, check the camera angle and compare a generated design with the original photo.
 
